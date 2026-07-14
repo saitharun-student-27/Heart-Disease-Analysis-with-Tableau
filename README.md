@@ -43,8 +43,8 @@ Heart disease is a leading cause of mortality worldwide. Analyzing large healthc
 ## Documentation & Demo
 
 - Final report: [`7.Doc and Demo/Final Report.pdf`](7.Doc%20and%20Demo/Final%20Report.pdf)
-- Demo link: [`7.Doc and Demo/Demo link.pdf`](7.Doc%20and%20Demo/Demo%20link.pdf)
-
+- Demo link: https://drive.google.com/file/d/12Wy4-HvQW5XHhjTCDRwMfJiLD9aWUW5y/view?usp=sharing (or)
+             https://youtu.be/QNsg5jQM-as.
 ## Social Impact
 
 Increases awareness of heart disease risk factors and supports healthcare professionals, researchers, students, and the public in understanding disease trends through interactive visual analytics — contributing to preventive healthcare.
